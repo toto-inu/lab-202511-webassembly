@@ -1,0 +1,26 @@
+{
+  "name": "webassembly-particles-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run asbuild && next build",
+    "start": "next start",
+    "lint": "next lint",
+    "asbuild:debug": "asc assembly/index.ts --target debug --outFile public/particles.wasm --bindings esm --exportRuntime",
+    "asbuild:release": "asc assembly/index.ts --target release --outFile public/particles.wasm --bindings esm --exportRuntime --optimize",
+    "asbuild": "npm run asbuild:release"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "assemblyscript": "^0.27.0",
+    "typescript": "^5.0.0"
+  }
+}
