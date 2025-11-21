@@ -35,3 +35,7 @@ next-env.d.ts
 # assemblyscript
 /build
 *.wasm
+
+# zig
+zig-out/
+.zig-cache/

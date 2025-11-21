@@ -9,7 +9,10 @@
     "lint": "next lint",
     "asbuild:debug": "asc assembly/index.ts --target debug --outFile public/particles.wasm --bindings esm --exportRuntime",
     "asbuild:release": "asc assembly/index.ts --target release --outFile public/particles.wasm --bindings esm --exportRuntime --optimize",
-    "asbuild": "npm run asbuild:release"
+    "asbuild": "npm run asbuild:release",
+    "zigbuild:debug": "cd zig && zig build -Doptimize=Debug && cp zig-out/bin/particles.wasm ../public/particles.wasm",
+    "zigbuild:release": "cd zig && zig build -Doptimize=ReleaseFast && cp zig-out/bin/particles.wasm ../public/particles.wasm",
+    "zigbuild": "npm run zigbuild:release"
   },
   "dependencies": {
     "next": "^14.0.0",
