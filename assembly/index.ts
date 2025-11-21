@@ -13,7 +13,7 @@ const MOUSE_RADIUS: f64 = 30.0;
 
 // メモリバッファを確保（最大20000パーティクル）
 const MAX_PARTICLES = 20000;
-const buffer = new Float64Array(MAX_PARTICLES * PARTICLE_SIZE);
+const buffer = new Array<f64>(MAX_PARTICLES * PARTICLE_SIZE);
 
 export function init(count: i32, w: f64, h: f64): void {
   particleCount = count;
